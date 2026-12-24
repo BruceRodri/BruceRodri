@@ -2,11 +2,11 @@
   <img src="assets/github-profile-banner.jpg" alt="Portada de ciberseguridad con un escudo digital luminoso y conexiones de red" width="100%" />
   <h1>Bruce Rodríguez</h1>
   <p><strong>Estudiante de Ingeniería en Tecnologías de la Información</strong><br />
-  Interés en ciberseguridad · Redes · Desarrollo de software</p>
+  Ciberseguridad · Redes · Desarrollo de software</p>
   <p>
     <a href="https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.credly.com/users/bruce-leroy-rodriguez-montalvan/badges/credly"><img src="https://img.shields.io/badge/Credly-4_insignias-FF6B35?style=for-the-badge&logo=credly&logoColor=white" alt="Credly, cuatro insignias" /></a>
     <img src="https://img.shields.io/badge/Enfoque-Ciberseguridad-12B8A6?style=for-the-badge" alt="Enfoque: ciberseguridad" />
-    <img src="https://img.shields.io/badge/Aprendizaje-Continuo-7C5CFC?style=for-the-badge" alt="Aprendizaje continuo" />
   </p>
 </div>
 
@@ -45,6 +45,13 @@ Me gusta aprender construyendo. Exploro cómo proteger sistemas y conectar redes
   </tr>
 </table>
 
+### 📊 Actividad en GitHub
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=BruceRodri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&locale=es" alt="Estadísticas de GitHub de BruceRodri" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BruceRodri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados en GitHub" />
+</p>
+
 ### 🧰 Tecnologías
 
 <p>
@@ -59,10 +66,12 @@ Me gusta aprender construyendo. Exploro cómo proteger sistemas y conectar redes
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-### 🏅 Credenciales recientes
+### 🏅 Insignias verificables
 
-<img src="https://img.shields.io/badge/AWS_Educate-Introduction_to_Cloud_101-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Educate Introduction to Cloud 101" />
-<img src="https://img.shields.io/badge/AWS_Educate-Getting_Started_with_Storage-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Educate Getting Started with Storage" />
+<a href="https://www.credly.com/users/bruce-leroy-rodriguez-montalvan/badges/credly"><img src="https://img.shields.io/badge/AWS_Educate-Introduction_to_Cloud_101-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Educate Introduction to Cloud 101" /></a>
+<a href="https://www.credly.com/users/bruce-leroy-rodriguez-montalvan/badges/credly"><img src="https://img.shields.io/badge/AWS_Educate-Getting_Started_with_Storage-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Educate Getting Started with Storage" /></a>
+<a href="https://www.credly.com/users/bruce-leroy-rodriguez-montalvan/badges/credly"><img src="https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Introduction to Cybersecurity" /></a>
+<a href="https://www.credly.com/users/bruce-leroy-rodriguez-montalvan/badges/credly"><img src="https://img.shields.io/badge/Cisco-Networking_Devices_and_Initial_Configuration-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking Devices and Initial Configuration" /></a>
 
 <details>
   <summary>English</summary>
