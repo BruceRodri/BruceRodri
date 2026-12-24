@@ -1,25 +1,74 @@
-# Bruce Rodríguez
-
-### Estudiante de Ingeniería en Tecnologías de la Información | Ciberseguridad
-
-Me interesa la ciberseguridad y la construcción de soluciones tecnológicas. Mi formación también abarca redes, internetworking y desarrollo de software. Disfruto aprender haciendo y convertir conceptos técnicos en proyectos funcionales.
-
-### Proyectos destacados
-
-- **[DeceptionNet](https://github.com/BruceRodri/DeceptionNet)** — laboratorio de ciberseguridad con honeypots, monitoreo de eventos y Moving Target Defense.
-- **[CercaActiva](https://github.com/BruceRodri/CercaActiva)** — aplicación web comunitaria con API, autenticación y control de acceso a datos.
-- **[NetflixDB Streaming Platform](https://github.com/BruceRodri/NetflixDB-Streaming-Platform)** — API REST y aplicación web con MySQL, autenticación y observabilidad.
-- **[Control de diapositivas por gestos](https://github.com/BruceRodri/control-diapositivas-por-gestos)** — visión por computadora con Python, MediaPipe y una CNN.
-
-**Tecnologías:** Python · Linux · Docker · Node.js · TypeScript · JavaScript · C#/.NET · PostgreSQL · MySQL  
-**Insignias recientes en Credly:** AWS Educate Introduction to Cloud 101 · AWS Educate Getting Started with Storage  
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/)
+<div align="center">
+  <img src="assets/github-profile-banner.jpg" alt="Portada de ciberseguridad con un escudo digital luminoso y conexiones de red" width="100%" />
+  <h1>Bruce Rodríguez</h1>
+  <p><strong>Estudiante de Ingeniería en Tecnologías de la Información</strong><br />
+  Interés en ciberseguridad · Redes · Desarrollo de software</p>
+  <p>
+    <a href="https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <img src="https://img.shields.io/badge/Enfoque-Ciberseguridad-12B8A6?style=for-the-badge" alt="Enfoque: ciberseguridad" />
+    <img src="https://img.shields.io/badge/Aprendizaje-Continuo-7C5CFC?style=for-the-badge" alt="Aprendizaje continuo" />
+  </p>
+</div>
 
 ---
 
-### Information Technology Engineering student | Cybersecurity
+### 👋 Sobre mí
 
-I’m interested in cybersecurity and building practical technology solutions. My studies also cover networking, internetworking, and software development. I enjoy learning by building functional projects.
+Me gusta aprender construyendo. Exploro cómo proteger sistemas y conectar redes, mientras desarrollo soluciones de software prácticas. Aquí reúno proyectos académicos y personales que muestran ese recorrido.
 
-**Focus areas:** cybersecurity · networking · software development  
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/)
+### 🚀 Proyectos seleccionados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ DeceptionNet</h3>
+      Laboratorio de ciberseguridad con honeypots, monitoreo de eventos y Moving Target Defense.
+      <br /><br /><a href="https://github.com/BruceRodri/DeceptionNet">Ver proyecto →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 CercaActiva</h3>
+      Aplicación comunitaria con API, autenticación y controles de acceso a datos.
+      <br /><br /><a href="https://github.com/BruceRodri/CercaActiva">Ver proyecto →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📺 NetflixDB Streaming Platform</h3>
+      API REST y aplicación web con MySQL, autenticación y observabilidad.
+      <br /><br /><a href="https://github.com/BruceRodri/NetflixDB-Streaming-Platform">Ver proyecto →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ Control por gestos</h3>
+      Visión por computadora con Python, MediaPipe y una CNN para controlar diapositivas.
+      <br /><br /><a href="https://github.com/BruceRodri/control-diapositivas-por-gestos">Ver proyecto →</a>
+    </td>
+  </tr>
+</table>
+
+### 🧰 Tecnologías
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# y .NET" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+### 🏅 Credenciales recientes
+
+<img src="https://img.shields.io/badge/AWS_Educate-Introduction_to_Cloud_101-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Educate Introduction to Cloud 101" />
+<img src="https://img.shields.io/badge/AWS_Educate-Getting_Started_with_Storage-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Educate Getting Started with Storage" />
+
+<details>
+  <summary>English</summary>
+  <p>IT Engineering student interested in cybersecurity, networking, and software development. I learn by building practical projects and exploring how technology can be made more useful and secure.</p>
+</details>
+
+<div align="center">
+  <sub>Gracias por visitar mi perfil · Thanks for stopping by</sub>
+</div>
