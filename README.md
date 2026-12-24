@@ -11,7 +11,9 @@ Me interesa la ciberseguridad y la construcción de soluciones tecnológicas. Mi
 - **[NetflixDB Streaming Platform](https://github.com/BruceRodri/NetflixDB-Streaming-Platform)** — API REST y aplicación web con MySQL, autenticación y observabilidad.
 - **[Control de diapositivas por gestos](https://github.com/BruceRodri/control-diapositivas-por-gestos)** — visión por computadora con Python, MediaPipe y una CNN.
 
-**Tecnologías:** Python · Linux · Docker · Node.js · TypeScript · JavaScript · C#/.NET · PostgreSQL · MySQL
+**Tecnologías:** Python · Linux · Docker · Node.js · TypeScript · JavaScript · C#/.NET · PostgreSQL · MySQL  
+**Insignias recientes en Credly:** AWS Educate Introduction to Cloud 101 · AWS Educate Getting Started with Storage  
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/)
 
 ---
 
@@ -19,4 +21,5 @@ Me interesa la ciberseguridad y la construcción de soluciones tecnológicas. Mi
 
 I’m interested in cybersecurity and building practical technology solutions. My studies also cover networking, internetworking, and software development. I enjoy learning by building functional projects.
 
-**Focus areas:** cybersecurity · networking · software development
+**Focus areas:** cybersecurity · networking · software development  
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/bruce-rodriguez-montalv%C3%A1n-805132377/)
