@@ -45,11 +45,10 @@ Me gusta aprender construyendo. Exploro cómo proteger sistemas y conectar redes
   </tr>
 </table>
 
-### 📊 Actividad en GitHub
+### 📊 Lenguajes en mis repositorios públicos
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=BruceRodri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&locale=es" alt="Estadísticas de GitHub de BruceRodri" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BruceRodri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados en GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BruceRodri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=es" alt="Distribución de lenguajes en los repositorios públicos" />
 </p>
 
 ### 🧰 Tecnologías
